@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block title %}
+  book_list - Book store
+{% endblock %}
+
+{% block content %}
+
+
+<table>
+        <thead>
+            <tr>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Genre</th>
+                <th>Year Published</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>The Hobbit</td>
+                <td>J.R.R. Tolkien</td>
+                <td>Fantasy</td>
+                <td>1937</td>
+            </tr>
+            <tr>
+                <td>Harry Potter and the Sorcerer's Stone</td>
+                <td>J.K. Rowling</td>
+                <td>Fantasy</td>
+                <td>1997</td>
+            </tr>
+            <tr>
+                <td>To Kill a Mockingbird</td>
+                <td>Harper Lee</td>
+                <td>Fiction</td>
+                <td>1960</td>
+            </tr>
+            <tr>
+                <td>The Great Gatsby</td>
+                <td>F. Scott Fitzgerald</td>
+                <td>Classics</td>
+                <td>1925</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+{% endblock %}

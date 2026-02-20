@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% block title %}
+  speaker-details - PILOT
+{% endblock %}
+{% block content %}
+
+
+ <h2>Student Application Form</h2>
+    <form action="/submit" method="POST">
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required><br><br>
+
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required><br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br><br>
+        </fieldset>
+
+        <!-- Contact Information -->
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="address">Home Address:</label>
+            <textarea id="address" name="address" rows="4" cols="50" required></textarea><br><br>
+        </fieldset>
+
+        <!-- Academic Information -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="grade">Current Grade Level:</label>
+            <input type="text" id="grade" name="grade" required><br><br>
+
+            <label for="subjects">Preferred Subjects:</label>
+            <input type="text" id="subjects" name="subjects" required><br><br>
+
+            <label for="extraCurricular">Extra-curricular Activities:</label>
+            <textarea id="extraCurricular" name="extraCurricular" rows="4" cols="50"></textarea><br><br>
+        </fieldset>
+
+        <!-- Submit -->
+        <fieldset>
+            <legend>Submit Application</legend>
+            <input type="submit" value="Submit Application">
+        </fieldset>
+    </form>
+
+{% endblock %}
+
+
+

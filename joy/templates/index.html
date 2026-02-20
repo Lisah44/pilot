@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block title %}
+  INDEX - PILOT
+{% endblock %}
+{% block content %}
+{% load static %}
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="hero-bg.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="venue-info-bg.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="venue-info-bg.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+<h2>Our main aim:</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet, perspiciatis, quaerat. In quae quisquam suscipit!.</p>
+
+<h2>Our achievements</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nesciunt, recusandae!</p>
+
+{% endblock %}
+
+
